@@ -1,0 +1,14 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"android": "2.207",
+		"win": "2.207",
+		"mac": "2.207",
+		"ios": "2.207"
+	},
+	"version": "v1.0.0",
+	"id": "custom.auto-rate-deco",
+	"name": "Auto Rate Deco",
+	"developer": "Creator",
+	"description": "Generates 10 random rate-worthy decoration styles with custom color palettes for selected editor objects."
+}
